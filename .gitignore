@@ -57,3 +57,5 @@ pnpm-debug.log*
 
 app/.env
 app/.DS_Store
+app/__pycache__/
+app/sub_agents/__pycache__/

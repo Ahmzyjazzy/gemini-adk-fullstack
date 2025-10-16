@@ -488,7 +488,7 @@ export default function App() {
         
         <div className="text-center space-y-6">
           <h1 className="text-4xl font-bold text-white flex items-center justify-center gap-3">
-            ✨ Gemini FullStack - ADK 🚀
+            ✨ Student Report Writing - ADK 🚀
           </h1>
           
           <div className="flex flex-col items-center space-y-4">
